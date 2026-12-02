@@ -1,9 +1,9 @@
 cask "token-slayer" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.30.25"
-  sha256 arm:   "65d29da82dd40da3b483181b897d31eb7e5a70c3be3125e8d8ab329312dcdcb5",
-         intel: "29d05c27c0eeec887b63d1f962a4cc4ae8684bd95e1206a318cf876cd8f93f5a"
+  version "0.30.26"
+  sha256 arm:   "aeccb9f50485bc17915bb04c1afda80a282ae962754c3dcfc9a6337899d41068",
+         intel: "072196dc073cfe7baeac71fa0ae291c0d8d771333c610dbb42fe5b985ab11b62"
 
   url "https://github.com/sigcrew/token-slayer-releases/releases/download/v#{version}/TokenSlayer-#{version}-mac-#{arch}.dmg",
       verified: "github.com/sigcrew/token-slayer-releases/"
